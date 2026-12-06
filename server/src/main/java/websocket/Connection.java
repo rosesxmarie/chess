@@ -1,4 +1,9 @@
 package websocket;
 
-public class Connection {
+import java.io.IOException;
+
+public interface Connection {
+    boolean isOpen();
+
+    void send(String message) throws IOException;
 }
